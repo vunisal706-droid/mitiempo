@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T13:23",
+ "actualizado": "2026-11-30T15:26",
  "eventos": [
   {
    "t": "Exposición. Ritmo y Resonancia – R&R",
@@ -280,17 +280,6 @@
    "lon": -3.6067
   },
   {
-   "t": "XV Festival Hocus Pocus",
-   "desde": "2026-11-20",
-   "hasta": "2026-11-29",
-   "lugar": "Granada",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/hoc_4VVNDz3.2e16d0ba.fill-275x202-c100.png",
-   "fuente": "turgranada",
-   "tipo": "musica",
-   "lat": 37.1882,
-   "lon": -3.6067
-  },
-  {
    "t": "Heritage, Fashion & The Art of Time in Granada",
    "desde": "2026-11-20",
    "hasta": "2027-01-10",
@@ -302,24 +291,58 @@
    "lon": -3.6067
   },
   {
-   "t": "VII Jornadas del Guiso y la Cuchara",
-   "desde": "2026-11-23",
-   "hasta": "2026-11-29",
-   "lugar": "Güéjar Sierra",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2026-11-1.2e16d0ba.fill-275x202-c100_MPfoUl4.png",
+   "t": "Belén Monumental de Huétor Tájar",
+   "desde": "2026-12-01",
+   "hasta": "2027-01-06",
+   "lugar": "Huétor Tájar",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/BELEN_HUETOR_TAJAR_JM05-kbNH-.2e16d0ba.fill-275x202-c100.png",
    "fuente": "turgranada",
    "tipo": "cultura",
-   "lat": 37.1599,
-   "lon": -3.4386
+   "lat": 37.1983,
+   "lon": -4.0469
   },
   {
-   "t": "Circo de los horrores",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-29",
-   "lugar": "Granada",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/400x504_ECI_Venta_PRISIONIA_G.2e16d0ba.fill-275x202-c100.jpg",
+   "t": "Navidad en Monachil 2026",
+   "desde": "2026-12-01",
+   "hasta": "2027-01-05",
+   "lugar": "Monachil",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/mona.2e16d0ba.fill-275x202-c100.jpg",
    "fuente": "turgranada",
-   "tipo": "teatro",
+   "tipo": "fiesta",
+   "lat": 37.1332,
+   "lon": -3.5372
+  },
+  {
+   "t": "Mercados Navideños de Granada",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-06",
+   "lugar": "Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2025-11-2.2e16d0ba.fill-275x202-c100_xcg7nqI.png",
+   "fuente": "turgranada",
+   "tipo": "mercado",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
+   "t": "Inverland Navidad 2026",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-07",
+   "lugar": "Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/inverland.2e16d0ba.fill-275x202-c100.jpg",
+   "fuente": "turgranada",
+   "tipo": "fiesta",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
+   "t": "Jornada de puertas abiertas en el Archivo de la Real Chancillería de Granada en la celebración del Día de la…",
+   "desde": "2026-12-04",
+   "hasta": "2026-12-04",
+   "lugar": "Granada",
+   "hora": "A las 10:00 horas",
+   "desc": "En la Jornada de puertas abiertas se mostrará al público asistente las instalaciones del Archivo en las que se desarrolla el tratamiento técnico de los documentos, los…",
+   "fuente": "junta",
+   "tipo": "cultura",
    "lat": 37.1882,
    "lon": -3.6067
   }
