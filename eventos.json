@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T15:26",
+ "actualizado": "2026-12-01T22:37",
  "eventos": [
   {
    "t": "Exposición. Ritmo y Resonancia – R&R",
@@ -31,28 +31,6 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/unicaja.2e16d0ba.fill-275x202-c100.png",
    "fuente": "turgranada",
    "tipo": "expo",
-   "lat": 37.1882,
-   "lon": -3.6067
-  },
-  {
-   "t": "Los sentidos de Andalucía",
-   "desde": "2026-09-18",
-   "hasta": "2027-01-31",
-   "lugar": "Granada",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2026-09-1.2e16d0ba.fill-275x202-c100_4erANPK.png",
-   "fuente": "turgranada",
-   "tipo": "cultura",
-   "lat": 37.1882,
-   "lon": -3.6067
-  },
-  {
-   "t": "Cuevas de Yungang. Feitan y las sombras de Buda: mil años de ecos del encuentro entre civilizaciones»",
-   "desde": "2026-09-21",
-   "hasta": "2026-11-30",
-   "lugar": "Granada",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/centro_arte_rey_chico_3.2e16d0ba.fill-275x202-c100.jpg",
-   "fuente": "turgranada",
-   "tipo": "cultura",
    "lat": 37.1882,
    "lon": -3.6067
   },
@@ -156,42 +134,6 @@
    "lon": -3.6067
   },
   {
-   "t": "Agenda noviembre Motril 2026",
-   "desde": "2026-11-01",
-   "hasta": "2026-11-30",
-   "lugar": "Motril",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Agenda_Motril.2e16d0ba.fill-275x202-c100.jpg",
-   "generico": true,
-   "fuente": "turgranada",
-   "tipo": "cultura",
-   "lat": 36.7507,
-   "lon": -3.5179
-  },
-  {
-   "t": "Agenda cultural noviembre Salobreña 2026",
-   "desde": "2026-11-01",
-   "hasta": "2026-11-30",
-   "lugar": "Salobreña",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/agenda_salobrena.dcd759c7.fill-275x202-c100.jpg",
-   "generico": true,
-   "fuente": "turgranada",
-   "tipo": "cultura",
-   "lat": 36.7428,
-   "lon": -3.5872
-  },
-  {
-   "t": "Agenda cultural Almuñécar noviembre 2026",
-   "desde": "2026-11-01",
-   "hasta": "2026-11-30",
-   "lugar": "Almuñécar",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/agenda_almunecar.2e16d0ba.fill-275x202-c100.jpg",
-   "generico": true,
-   "fuente": "turgranada",
-   "tipo": "cultura",
-   "lat": 36.7325,
-   "lon": -3.6917
-  },
-  {
    "t": "200 años de fotografía",
    "desde": "2026-11-03",
    "hasta": "2027-05-31",
@@ -291,6 +233,18 @@
    "lon": -3.6067
   },
   {
+   "t": "Día de la Bandera de Andalucía 2026. Exposición en el Archivo Histórico Provincial de Granada (AHPGR)",
+   "desde": "2026-11-30",
+   "hasta": "2026-12-06",
+   "lugar": "Granada",
+   "hora": "8:30 a 14:00 h.",
+   "desc": "Con motivo del Día de la bandera de Andalucía , el Archivo Histórico Provincial de Granada abre sus instalaciones a la ciudadanía para mostrar la exposición en paneles…",
+   "fuente": "junta",
+   "tipo": "expo",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
    "t": "Belén Monumental de Huétor Tájar",
    "desde": "2026-12-01",
    "hasta": "2027-01-06",
@@ -335,12 +289,46 @@
    "lon": -3.6067
   },
   {
+   "t": "Teoría y juego. Máquinas, aparatos y flores. Flamenco García Lorca F.G.L",
+   "desde": "2026-12-02",
+   "hasta": "2027-03-28",
+   "lugar": "Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2026-11-3.2e16d0ba.fill-275x202-c100.png",
+   "fuente": "turgranada",
+   "tipo": "musica",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
+   "t": "El eco de Los Ángeles. Retrospectiva de 1963 a 1976",
+   "desde": "2026-12-03",
+   "hasta": "2027-01-08",
+   "lugar": "Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/eco.2e16d0ba.fill-275x202-c100.jpg",
+   "fuente": "turgranada",
+   "tipo": "cultura",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
    "t": "Jornada de puertas abiertas en el Archivo de la Real Chancillería de Granada en la celebración del Día de la…",
    "desde": "2026-12-04",
    "hasta": "2026-12-04",
    "lugar": "Granada",
    "hora": "A las 10:00 horas",
    "desc": "En la Jornada de puertas abiertas se mostrará al público asistente las instalaciones del Archivo en las que se desarrolla el tratamiento técnico de los documentos, los…",
+   "fuente": "junta",
+   "tipo": "cultura",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
+   "t": "XVIII Jornada Técniva de Archivos-Inteligencia Artificial y Archivos (AHPGR)",
+   "desde": "2026-12-18",
+   "hasta": "2026-12-18",
+   "lugar": "Granada",
+   "hora": "9:00 h a 14:00 h.",
+   "desc": "El próximo 18 de diciembre celebramos la XVIII Jornada Técnica de Archivos de la Provincia , dedicada este año a la Inteligencia Artificial (IA) y su aplicación en las…",
    "fuente": "junta",
    "tipo": "cultura",
    "lat": 37.1882,
