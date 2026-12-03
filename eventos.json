@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T22:37",
+ "actualizado": "2026-12-03T03:48",
  "eventos": [
   {
    "t": "Exposición. Ritmo y Resonancia – R&R",
@@ -145,17 +145,6 @@
    "lon": -3.7865
   },
   {
-   "t": "A tres voces",
-   "desde": "2026-11-03",
-   "hasta": "2026-12-02",
-   "lugar": "Granada",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2026-11-0.2e16d0ba.fill-275x202-c100_jEXEIOa.png",
-   "fuente": "turgranada",
-   "tipo": "cultura",
-   "lat": 37.1882,
-   "lon": -3.6067
-  },
-  {
    "t": "Patrimonio Flamenco. La Chumbera - El Sacromonte",
    "desde": "2026-11-06",
    "hasta": "2026-12-12",
@@ -267,6 +256,17 @@
    "lon": -3.5372
   },
   {
+   "t": "Programación de navidad 2026-2027 en Motril",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "lugar": "Motril",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/mot_1qUfYIO.2e16d0ba.fill-275x202-c100.jpg",
+   "fuente": "turgranada",
+   "tipo": "fiesta",
+   "lat": 36.7507,
+   "lon": -3.5179
+  },
+  {
    "t": "Mercados Navideños de Granada",
    "desde": "2026-12-02",
    "hasta": "2027-01-06",
@@ -274,6 +274,17 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2025-11-2.2e16d0ba.fill-275x202-c100_xcg7nqI.png",
    "fuente": "turgranada",
    "tipo": "mercado",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
+   "t": "Videomapping navideño",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-06",
+   "lugar": "Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/692964edd1203.2e16d0ba.fill-275x202-c100.png",
+   "fuente": "turgranada",
+   "tipo": "cultura",
    "lat": 37.1882,
    "lon": -3.6067
   },
@@ -296,6 +307,39 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2026-11-3.2e16d0ba.fill-275x202-c100.png",
    "fuente": "turgranada",
    "tipo": "musica",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
+   "t": "Arquitectura del cante jondo: bibliografía, biografía y biología",
+   "desde": "2026-12-02",
+   "hasta": "2027-03-28",
+   "lugar": "Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/article.2e16d0ba.fill-275x202-c100_WcUBMQv.jpg",
+   "fuente": "turgranada",
+   "tipo": "cultura",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
+   "t": "El ángel y la musa cazando al duende. Palacio de los Condes de Gabia.",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-28",
+   "lugar": "Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/lorca.2e16d0ba.fill-275x202-c100.jpg",
+   "fuente": "turgranada",
+   "tipo": "cultura",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
+   "t": "El ángel y la musa cazando al duende. Centro Cultural Gran Capitán",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-28",
+   "lugar": "Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/lorca.2e16d0ba.fill-275x202-c100.jpg",
+   "fuente": "turgranada",
+   "tipo": "cultura",
    "lat": 37.1882,
    "lon": -3.6067
   },
