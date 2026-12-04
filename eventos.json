@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T03:48",
+ "actualizado": "2026-12-04T05:14",
  "eventos": [
   {
    "t": "Exposición. Ritmo y Resonancia – R&R",
@@ -86,17 +86,6 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2026-10-0.2e16d0ba.fill-275x202-c100_xCNk9CM.png",
    "fuente": "turgranada",
    "tipo": "cultura",
-   "lat": 37.1882,
-   "lon": -3.6067
-  },
-  {
-   "t": "Festival Grafic, obra gráfica y arte sobre papel. III edición",
-   "desde": "2026-10-14",
-   "hasta": "2026-12-03",
-   "lugar": "Granada",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2026-10-2.2e16d0ba.fill-275x202-c100_piSxquS.png",
-   "fuente": "turgranada",
-   "tipo": "musica",
    "lat": 37.1882,
    "lon": -3.6067
   },
@@ -241,8 +230,8 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/BELEN_HUETOR_TAJAR_JM05-kbNH-.2e16d0ba.fill-275x202-c100.png",
    "fuente": "turgranada",
    "tipo": "cultura",
-   "lat": 37.1983,
-   "lon": -4.0469
+   "lat": null,
+   "lon": null
   },
   {
    "t": "Navidad en Monachil 2026",
@@ -351,6 +340,28 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/eco.2e16d0ba.fill-275x202-c100.jpg",
    "fuente": "turgranada",
    "tipo": "cultura",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
+   "t": "Flamenco garcia lorca",
+   "desde": "2026-12-03",
+   "hasta": "2027-02-28",
+   "lugar": "Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/lorca.2e16d0ba.fill-275x202-c100.jpg",
+   "fuente": "turgranada",
+   "tipo": "musica",
+   "lat": 37.1882,
+   "lon": -3.6067
+  },
+  {
+   "t": "Circuito de Navidad 2026 Diputación de Granada",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-30",
+   "lugar": "Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/circuitonavidad26.2e16d0ba.fill-275x202-c100.jpg",
+   "fuente": "turgranada",
+   "tipo": "fiesta",
    "lat": 37.1882,
    "lon": -3.6067
   },
