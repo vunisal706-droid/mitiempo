@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T05:14",
+ "actualizado": "2026-12-05T13:20",
  "eventos": [
   {
    "t": "Exposición. Ritmo y Resonancia – R&R",
@@ -362,18 +362,6 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/circuitonavidad26.2e16d0ba.fill-275x202-c100.jpg",
    "fuente": "turgranada",
    "tipo": "fiesta",
-   "lat": 37.1882,
-   "lon": -3.6067
-  },
-  {
-   "t": "Jornada de puertas abiertas en el Archivo de la Real Chancillería de Granada en la celebración del Día de la…",
-   "desde": "2026-12-04",
-   "hasta": "2026-12-04",
-   "lugar": "Granada",
-   "hora": "A las 10:00 horas",
-   "desc": "En la Jornada de puertas abiertas se mostrará al público asistente las instalaciones del Archivo en las que se desarrolla el tratamiento técnico de los documentos, los…",
-   "fuente": "junta",
-   "tipo": "cultura",
    "lat": 37.1882,
    "lon": -3.6067
   },
