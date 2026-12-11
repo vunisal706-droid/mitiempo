@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T19:43",
+ "actualizado": "2026-12-11T20:52",
  "eventos": [
   {
    "t": "Exposición. Ritmo y Resonancia – R&R",
@@ -53,8 +53,8 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/banda_gus.2e16d0ba.fill-275x202-c100.jpg",
    "fuente": "turgranada",
    "tipo": "musica",
-   "lat": null,
-   "lon": null
+   "lat": 37.2993,
+   "lon": -3.1392
   },
   {
    "t": "Música en los barrios",
@@ -218,8 +218,8 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2025-12-0.2e16d0ba.fill-275x202-c100_taih7Lo.png",
    "fuente": "turgranada",
    "tipo": "fiesta",
-   "lat": 37.1599,
-   "lon": -3.4386
+   "lat": null,
+   "lon": null
   },
   {
    "t": "Programación de navidad 2026-2027 en Motril",
