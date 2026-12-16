@@ -1,17 +1,6 @@
 {
- "actualizado": "2026-12-14T20:53",
+ "actualizado": "2026-12-16T00:23",
  "eventos": [
-  {
-   "t": "Exposición. Ritmo y Resonancia – R&R",
-   "desde": "2026-05-22",
-   "hasta": "2027-05-15",
-   "lugar": "Granada",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/eventoa-ritmo-resonancia.2e16d0ba.fill-275x202-c100.jpg",
-   "fuente": "turgranada",
-   "tipo": "expo",
-   "lat": 37.1882,
-   "lon": -3.6067
-  },
   {
    "t": "V Centenario de Carlos V en la Alhambra",
    "desde": "2026-07-20",
@@ -178,17 +167,6 @@
    "lon": -3.6067
   },
   {
-   "t": "Belén Monumental de Huétor Tájar",
-   "desde": "2026-12-01",
-   "hasta": "2027-01-06",
-   "lugar": "Huétor Tájar",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/BELEN_HUETOR_TAJAR_JM05-kbNH-.2e16d0ba.fill-275x202-c100.png",
-   "fuente": "turgranada",
-   "tipo": "cultura",
-   "lat": 37.1983,
-   "lon": -4.0469
-  },
-  {
    "t": "Navidad en Monachil 2026",
    "desde": "2026-12-01",
    "hasta": "2027-01-05",
@@ -218,8 +196,19 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/mot_1qUfYIO.2e16d0ba.fill-275x202-c100.jpg",
    "fuente": "turgranada",
    "tipo": "fiesta",
-   "lat": null,
-   "lon": null
+   "lat": 36.7507,
+   "lon": -3.5179
+  },
+  {
+   "t": "Belén Monumental de Huétor Tájar",
+   "desde": "2026-12-01",
+   "hasta": "2027-01-06",
+   "lugar": "Huétor Tájar",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/BELEN_HUETOR_TAJAR_JM05-kbNH-.2e16d0ba.fill-275x202-c100.png",
+   "fuente": "turgranada",
+   "tipo": "cultura",
+   "lat": 37.1983,
+   "lon": -4.0469
   },
   {
    "t": "Mercados Navideños de Granada",
@@ -352,6 +341,17 @@
    "tipo": "cultura",
    "lat": 37.1191,
    "lon": -3.584
+  },
+  {
+   "t": "Navidad en Alhama de Granada",
+   "desde": "2026-12-04",
+   "hasta": "2027-01-06",
+   "lugar": "Alhama de Granada",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/alhama.2e16d0ba.fill-275x202-c100.jpg",
+   "fuente": "turgranada",
+   "tipo": "fiesta",
+   "lat": null,
+   "lon": null
   },
   {
    "t": "XVIII Jornada Técniva de Archivos-Inteligencia Artificial y Archivos (AHPGR)",
