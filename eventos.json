@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T10:58",
+ "actualizado": "2026-12-18T10:33",
  "eventos": [
   {
    "t": "V Centenario de Carlos V en la Alhambra",
@@ -174,8 +174,8 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/mona.2e16d0ba.fill-275x202-c100.jpg",
    "fuente": "turgranada",
    "tipo": "fiesta",
-   "lat": null,
-   "lon": null
+   "lat": 37.1332,
+   "lon": -3.5372
   },
   {
    "t": "Navidad en Güejar Sierra",
