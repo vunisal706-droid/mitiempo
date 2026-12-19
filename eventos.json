@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T10:33",
+ "actualizado": "2026-12-19T10:02",
  "eventos": [
   {
    "t": "V Centenario de Carlos V en la Alhambra",
@@ -167,6 +167,17 @@
    "lon": -3.6067
   },
   {
+   "t": "Belén Monumental de Huétor Tájar",
+   "desde": "2026-12-01",
+   "hasta": "2027-01-06",
+   "lugar": "Huétor Tájar",
+   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/BELEN_HUETOR_TAJAR_JM05-kbNH-.2e16d0ba.fill-275x202-c100.png",
+   "fuente": "turgranada",
+   "tipo": "cultura",
+   "lat": 37.1983,
+   "lon": -4.0469
+  },
+  {
    "t": "Navidad en Monachil 2026",
    "desde": "2026-12-01",
    "hasta": "2027-01-05",
@@ -185,8 +196,8 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2025-12-0.2e16d0ba.fill-275x202-c100_taih7Lo.png",
    "fuente": "turgranada",
    "tipo": "fiesta",
-   "lat": 37.1599,
-   "lon": -3.4386
+   "lat": null,
+   "lon": null
   },
   {
    "t": "Programación de navidad 2026-2027 en Motril",
@@ -198,17 +209,6 @@
    "tipo": "fiesta",
    "lat": 36.7507,
    "lon": -3.5179
-  },
-  {
-   "t": "Belén Monumental de Huétor Tájar",
-   "desde": "2026-12-01",
-   "hasta": "2027-01-06",
-   "lugar": "Huétor Tájar",
-   "img": "https://cdn.dipgra.es/my-media-files-bucket/images/BELEN_HUETOR_TAJAR_JM05-kbNH-.2e16d0ba.fill-275x202-c100.png",
-   "fuente": "turgranada",
-   "tipo": "cultura",
-   "lat": 37.1983,
-   "lon": -4.0469
   },
   {
    "t": "Mercados Navideños de Granada",
@@ -352,18 +352,6 @@
    "tipo": "fiesta",
    "lat": 37.0069,
    "lon": -3.9896
-  },
-  {
-   "t": "XVIII Jornada Técniva de Archivos-Inteligencia Artificial y Archivos (AHPGR)",
-   "desde": "2026-12-18",
-   "hasta": "2026-12-18",
-   "lugar": "Granada",
-   "hora": "9:00 h a 14:00 h.",
-   "desc": "El próximo 18 de diciembre celebramos la XVIII Jornada Técnica de Archivos de la Provincia , dedicada este año a la Inteligencia Artificial (IA) y su aplicación en las…",
-   "fuente": "junta",
-   "tipo": "cultura",
-   "lat": 37.1882,
-   "lon": -3.6067
   }
  ]
 }
