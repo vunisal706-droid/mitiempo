@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T10:02",
+ "actualizado": "2026-12-20T10:09",
  "eventos": [
   {
    "t": "V Centenario de Carlos V en la Alhambra",
@@ -119,8 +119,8 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2026-11-0.2e16d0ba.fill-275x202-c100_umpO97U.png",
    "fuente": "turgranada",
    "tipo": "expo",
-   "lat": 37.3396,
-   "lon": -3.7865
+   "lat": null,
+   "lon": null
   },
   {
    "t": "José María García de Paredes | Espacios de encuentro",
@@ -196,8 +196,8 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/Captura_de_pantalla_2025-12-0.2e16d0ba.fill-275x202-c100_taih7Lo.png",
    "fuente": "turgranada",
    "tipo": "fiesta",
-   "lat": null,
-   "lon": null
+   "lat": 37.1599,
+   "lon": -3.4386
   },
   {
    "t": "Programación de navidad 2026-2027 en Motril",
