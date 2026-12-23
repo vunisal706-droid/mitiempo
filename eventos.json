@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T11:36",
+ "actualizado": "2026-12-23T11:28",
  "eventos": [
   {
    "t": "V Centenario de Carlos V en la Alhambra",
@@ -207,8 +207,8 @@
    "img": "https://cdn.dipgra.es/my-media-files-bucket/images/mot_1qUfYIO.2e16d0ba.fill-275x202-c100.jpg",
    "fuente": "turgranada",
    "tipo": "fiesta",
-   "lat": null,
-   "lon": null
+   "lat": 36.7507,
+   "lon": -3.5179
   },
   {
    "t": "Mercados Navideños de Granada",
